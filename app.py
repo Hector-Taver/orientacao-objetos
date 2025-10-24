@@ -19,4 +19,10 @@ back_end.exibir_infos()
 jailson.matricular(front_end)
 jailson.matricular(back_end)
 
+# adicionar notas do aluno por disciplina
+jailson.adicionar_nota(front_end, 6)
+jailson.adicionar_nota(front_end, 10)
+jailson.adicionar_nota(back_end, 10)
+jailson.adicionar_nota(back_end, 5)
+
 jailson.exibir_boletim()
